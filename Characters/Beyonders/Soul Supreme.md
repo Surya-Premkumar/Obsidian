@@ -17,7 +17,7 @@ Each soul shard has their own Aspectual Formation and generates their own unique
 # Fragments 
 
 ### Wheel of fortune 
-Manages/ protects the [[Fate and Destiny]] of [[Selfless]]
+Manages/ protects the [[Fate and Destiny]] of [[Soul Supreme]]
 
 
 ### The Hermit
@@ -29,7 +29,7 @@ Experiments on [[Person|People]] to attempt to recreate a multi-soul vessel to c
 # [[Soul]]
 
 ### Soul Manifestation at the Border of Life and Death 
-When the mortal body reaches its limit and is about to die, the tether between the soul and the body is at its weakest, and when [[Selfless]] is at his strongest. He can manifest multiple soul shards into soul manifestations, allowing them to act independently of the main body, multiplying his combat power by turning him into a small army who can work in perfect unison.
+When the mortal body reaches its limit and is about to die, the tether between the soul and the body is at its weakest, and when [[Soul Supreme]] is at his strongest. He can manifest multiple soul shards into soul manifestations, allowing them to act independently of the main body, multiplying his combat power by turning him into a small army who can work in perfect unison.
 
 ### [[Veil of Life and Death]]
 

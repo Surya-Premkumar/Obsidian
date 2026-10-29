@@ -3,7 +3,7 @@ tags:
   - Faction
 ---
 Members 
-- [[Selfless]]
+- [[Soul Supreme]]
 - [[Isolations]]
 - [[Time Guy]]
 
