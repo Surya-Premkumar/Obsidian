@@ -23,13 +23,24 @@
             "id": "d2bae8979d21193e",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Contents.base",
-                "viewName": "Table"
+                "file": "A Matter of Principles/A Matter of Principles.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-table",
-              "title": "Contents"
+              "icon": "lucide-file",
+              "title": "A Matter of Principles"
             }
           }
         ],
@@ -184,6 +195,19 @@
   },
   "active": "d2bae8979d21193e",
   "lastOpenFiles": [
+    "Dao/Principles/Untitled.md",
+    "Dao/Principles/The Dao of Events.md",
+    "Characters/Land of Rivers and Lakes/Soul Supreme.md",
+    "Characters/Ascendants/Transcension Candidates/Tempa.md",
+    "A Matter of Principles/Chapters/Chapter 1 - Tian.md",
+    "A Matter of Principles/Chapters",
+    "Dao/Principles/Fate and Destiny.md",
+    "Characters/Beyonders/Soul Supreme.md",
+    "Characters/Ascendants/Transcension Candidates/Time Guy.md",
+    "A Matter of Principles/A Matter of Principles.md",
+    "Characters/Ascendants/Transcension Candidates/Boundless.md",
+    "Characters/Covenant/Untitled 1.md",
+    "Contents.base",
     "Urbanized Drone Delivery System.md",
     "Characters/Solo/Main Character.md",
     "Characters/Land of Rivers and Lakes/Martial Supreme.md",
@@ -192,33 +216,19 @@
     "A Matter of Principles/Volume 2.md",
     "Regions/Azure Star System/Azure Star System.md",
     "Factions/Organisations/Nomads.md",
-    "A Matter of Principles/A Matter of Principles.md",
     "A Matter of Principles/Volume 3.md",
     "A Matter of Principles/Volume 1.md",
-    "Characters/Ascendants/Transcension Candidates/Time Guy.md",
     "Dao/Life/Death.md",
     "Regions/Caldera.md",
     "Dao/Principles/Qi.md",
-    "Contents.base",
     "Regions/Rivers and Lakes/Land of Rivers and Lakes.md",
-    "Regions/Black Hole.md",
-    "Characters/Covenant/Asura.md",
     "Regions/Rivers and Lakes",
-    "Regions/System A/System A.md",
-    "Regions/Black Haven/Planet X.md",
     "Regions/Black Haven",
     "Regions/System A",
-    "Regions/System A/Planet A.md",
-    "Regions/Artificial Heaven.md",
     "Regions/Land of Demons",
-    "Regions/Havens/Haven.md",
-    "Characters/Ascendants/Sage of Humanity.md",
-    "Regions/Veil of Life and Death.md",
-    "Characters/Beyonders/Selfless.md",
     "Regions/Azure Star System",
     "Factions/Societies",
     "zFiles/tattoo.mp4",
-    "Dao/Life",
-    "Characters/Land of Rivers and Lakes"
+    "Dao/Life"
   ]
 }

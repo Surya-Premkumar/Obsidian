@@ -3,10 +3,14 @@ tags:
   - Character
 aliases:
   - Smith
+  - Selfless
 ---
-Complete maniac.
+# History 
 
-Soul dissipated unnaturally leaving him as a body acting on instincts. By the time a new soul formed, Smith had already gained complete control over his self and shattered the soul in its infancy, creating soul shards designed for his body, in contrast to the standard of a body acting as a vessel for the soul. Each soul shard is creating an Aspectual Formation.
+Originally a slave in the [[Land of Rivers and Lakes]]. 
+
+
+Soul dissipated unnaturally leaving him as a body acting on instincts. Each soul shard is creating an Aspectual Formation.
 
 ### Volume 2 (Post Underworld)
 Each soul shard has their own Aspectual Formation and generates their own unique [[Principle|Principles]], making him the most versatile [[Stage 1]] to exist.
@@ -17,7 +21,11 @@ Each soul shard has their own Aspectual Formation and generates their own unique
 # Fragments 
 
 ### Wheel of fortune 
+<<<<<<<< HEAD:Characters/Beyonders/Soul Supreme.md
 Manages/ protects the [[Fate and Destiny]] of [[Soul Supreme]]
+========
+Manages/ protects the [[The Dao of Events]] of [[Soul Supreme]]
+>>>>>>>> 64e427d (Update vault 2026-12-03 11:46):Characters/Land of Rivers and Lakes/Soul Supreme.md
 
 
 ### The Hermit

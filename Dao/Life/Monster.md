@@ -11,6 +11,6 @@ Those who exist inside the impossible.
 Has the ability to directly teach his knowledge to others
 
 
-# [[Time Guy]]
+# [[Tempa]]
 
 Copy other paths through [[Time]].
