@@ -2,4 +2,4 @@
 tags:
   - Location
 ---
-Place of [[Time Guy]]
+Place of [[Temporal]]

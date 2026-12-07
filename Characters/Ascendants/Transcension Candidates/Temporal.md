@@ -22,6 +22,14 @@ Originally a
 
 # [[Time]]
 
+## old
+
+### Parallelism 
+
+Split of a branch of time to create a minor parallel reality, dragging opponent into it, causing them to be disoriented controlling 2 bodies
+
+
+## Current
 ### Time Heals all Wounds
 Expends his time to instantly heal any wound
 

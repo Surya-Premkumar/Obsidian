@@ -3,14 +3,16 @@ tags:
   - Character
 aliases:
   - Smith
+  - Selfless
   - Unchained
 ---
 A former slave who tore down the tyranny of [[Land of Rivers and Lakes]], alongside [[Martial Supreme]] and [[Sword Supreme]]
 
 # History
 
-In the beginning, there 
 
+
+Originally a slave in the [[Land of Rivers and Lakes]]. 
 
 
 

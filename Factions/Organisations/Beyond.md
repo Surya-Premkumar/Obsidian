@@ -5,7 +5,7 @@ tags:
 Members 
 - [[Soul Supreme]]
 - [[Isolations]]
-- [[Time Guy]]
+- [[Temporal]]
 
 
 Future members 

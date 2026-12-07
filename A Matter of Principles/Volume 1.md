@@ -28,13 +28,13 @@ Visits a Sun and obtains enlightenment, comparing the countless uncontrolled flo
 
 [[Stability Society]] requests MC to be a mediator between them & the horizon walkers since he is regarded as neutral. He arrives, conflict is not resolved. Stability try to attack Horizon Walkers, but the Horizon Walkers leave, quite easily. 
 
-[[Time Guy]] speaks to [[Scientist]] about the concepts of [[Space]] and [[Time]] to consolidate his understanding, using [[Scientist]]'s [[Monster]] Aspect of Teaching. In exchange, [[Time Guy]] must provide support to the [[Nomads]] in his present time ([[Volume 3]])
+[[Temporal]] speaks to [[Scientist]] about the concepts of [[Space]] and [[Time]] to consolidate his understanding, using [[Scientist]]'s [[Monster]] Aspect of Teaching. In exchange, [[Temporal]] must provide support to the [[Nomads]] in his present time ([[Volume 3]])
 
 
 
 
 
-[[Project Alpha-7]] is used and damaged the [[Web of Space & Time]], allowing [[Time Guy]] to interfere 
+[[Project Alpha-7]] is used and damaged the [[Web of Space & Time]], allowing [[Temporal]] to interfere 
 
 
 
