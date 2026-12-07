@@ -5,7 +5,7 @@ tags:
 Members 
 - [[Soul Supreme]]
 - [[Isolations]]
-- [[Tempa]]
+- [[Temporal]]
 
 
 Future members 

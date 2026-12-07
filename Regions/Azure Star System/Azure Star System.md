@@ -2,4 +2,4 @@
 tags:
   - Location
 ---
-Place of [[Tempa]]
+Place of [[Temporal]]

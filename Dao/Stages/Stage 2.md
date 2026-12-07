@@ -14,7 +14,7 @@ Unified from [[Stage 1]]
 Candidates
 - [[Boundless]]
 - [[Characters/Ascendants/Transcension Candidates/Mara]]
-- [[Tempa]]
+- [[Temporal]]
 - [[Main Character|Light of Heaven]]
 - [[Dark Heavens Emperor]]
 
