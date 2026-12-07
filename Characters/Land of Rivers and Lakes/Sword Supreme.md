@@ -2,7 +2,7 @@
 tags:
   - Character
 ---
-Sword guy
+Blade guy. Also a former slave, alongside [[Soul Supreme]] and [[Martial Supreme]]. Can use anything as a sword, even his nails and teeth 
 
 # Sword Soul Unification 
 
@@ -19,7 +19,7 @@ Entered Rift to refine [Slashing Memories]
 ### [Slashing Memories]
 Removes older memories to prevent mental overload
 
-### [Omnipresent Slash]
+### [Omnipresence]
 
 ```
 From nothing comes One
@@ -30,6 +30,6 @@ And Three becomes everything
 
 3 slashes for 3 axis
 
-# [[Qi]]
+# [[Energy]]
 
 

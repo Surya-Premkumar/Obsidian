@@ -1,4 +1,6 @@
 ---
 tags:
   - Dao
+aliases:
+  - Qi
 ---

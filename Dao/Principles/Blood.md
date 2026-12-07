@@ -28,5 +28,5 @@ Utilising the blood in the body to reinforce the muscles, skin and bones
 
 [[Thousands]]: First child of [[Characters/Ascendants/Transcension Candidates/Mara]]. Very very old centipedal creature prioritises physical enhancement 
 
-[[Crimson Witch]]
+[[Aletha]]
 

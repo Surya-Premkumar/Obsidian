@@ -3,6 +3,7 @@ tags:
   - Character
 node_size: "2"
 aliases:
+  - Light of Heaven
 ---
 
 

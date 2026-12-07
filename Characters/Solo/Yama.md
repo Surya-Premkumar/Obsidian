@@ -23,6 +23,6 @@ Melee: Destructive Aura
 Ranged: Annihilation that spreads towards the target, not fast, but wide spread
 
 
-# [[Fate and Destiny]]
+# [[Events]]
 
-Is a living calamity, and is protected by [[Ceaseless Calamities]].
+Is a living calamity, and is protected by [[Tribulations]].

@@ -12,6 +12,8 @@ Turning Dreams & Imagination into Reality
 
 # Early life
 
+Originally a young tribe leader, alongside [[Time Guy]] during the end of [[Era of Order]]
+
 
 
 # Distant Realms Formation 

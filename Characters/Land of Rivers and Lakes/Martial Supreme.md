@@ -6,6 +6,6 @@ Martial arts guy
 
 # [[Strength]]
 
-# [[Qi]]
+# [[Energy]]
 
 

@@ -1,2 +1,2 @@
 
-Comrpised of [[Qi]]
+Comrpised of [[Energy]]

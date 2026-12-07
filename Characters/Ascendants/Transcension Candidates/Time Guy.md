@@ -2,9 +2,14 @@
 tags:
   - Character
 aliases:
+node_size: "2"
 ---
 A [[Monster]] trapped in the [[Web of Space & Time]], used the distorted time to interfere with existence.
 
+
+# History
+
+Originally a 
 
 # Transcendence Candidacy 
 
@@ -38,6 +43,8 @@ Speeds up time on a target individual, aging them by hundreds of years immediate
 
 ### Distorting the [[Web of Space & Time]]
 Damages the [[Web of Space & Time|Web]], allowing him to appear in moments of history where the [[Web of Space & Time|Web]] is already damaged, such as the activation of [[Project Alpha-7]]. 
+
+[[]]
 
 ## Counters
 ### Forevermore 

@@ -4,81 +4,123 @@
     "type": "split",
     "children": [
       {
-        "id": "8e5a20a64d728582",
+        "id": "73d2f4e792e5e37b",
         "type": "tabs",
         "children": [
           {
-            "id": "059f2c63239c292a",
+            "id": "626da19653884855",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Ascendants/Transcension Candidates/Mara.md",
+                "file": "Characters/Solo/Amani.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mara"
+              "title": "Amani"
             }
           },
           {
-            "id": "b5f5c956ef7c2fb1",
+            "id": "40c05228c7902939",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Covenant/Blood Tyrant.md",
+                "file": "Characters/Beyonders/Isolations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Blood Tyrant"
+              "title": "Isolations"
             }
           },
           {
-            "id": "5e17d7dbab5298ac",
+            "id": "62cb04dda7dce0b9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Horizon Walkers/Scouted/Sound of the Wind.md",
+                "file": "Characters/Ascendants/Transcension Candidates/Boundless.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sound of the Wind"
+              "title": "Boundless"
             }
           },
           {
-            "id": "f43529a061fc71cf",
+            "id": "8142b997689f7aa2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stuff/Creatures/Blood Stuff/Red Wolf.md",
+                "file": "Characters/Solo/Yang Supreme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Red Wolf"
+              "title": "Yang Supreme"
             }
           },
           {
-            "id": "d7b9ac93bc77254e",
+            "id": "2db81da23e49e62a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/Covenant/Red Wolves.md",
+                "file": "Characters/Ascendants/Transcension Candidates/Time Guy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Red Wolves"
+              "title": "Time Guy"
+            }
+          },
+          {
+            "id": "cb34429f9eed7210",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Characters/Ascendants/Transcension Candidates/Boundless.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Boundless"
+            }
+          },
+          {
+            "id": "dde1373ec477d0cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Timeline/Era of Order.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Era of Order"
+            }
+          },
+          {
+            "id": "e047826b26b774ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Timeline/Era of Order.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Era of Order"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -98,7 +140,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -208,6 +252,21 @@
             }
           },
           {
+            "id": "f6ccb3da138b478c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Timeline/Era of Order.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
             "id": "876fa3f594a44fb0",
             "type": "leaf",
             "state": {
@@ -216,28 +275,13 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "f6ccb3da138b478c",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "Characters/Horizon Walkers/Scientist.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline of Scientist"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 1040.5
+    "width": 593.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -250,35 +294,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "b5f5c956ef7c2fb1",
+  "active": "e047826b26b774ac",
   "lastOpenFiles": [
-    "Characters/Horizon Walkers/Scouted/Sound of the Wind.md",
-    "Characters/Covenant/Crimson Witch.md",
-    "Characters/Covenant/Blood Tyrant.md",
-    "Characters/Ascendants/Transcension Candidates/Mara.md",
-    "Characters/Covenant/Asura.md",
-    "Characters/Beyonders/Isolations.md",
-    "Characters/Covenant/Varuna.md",
-    "Characters/Covenant/Thousands.md",
-    "Characters/Covenant/Third Senior Disciple.md",
-    "Factions/Organisations/Covenant.md",
-    "Characters/Covenant/Red Wolves.md",
-    "Regions/Caldera.md",
-    "Stuff/Creatures/Blood Stuff/Blood Centipede.md",
-    "Stuff/Creatures/Dark Beast.md",
-    "Stuff/Creatures/Dream Body.md",
-    "Stuff/Creatures/Blood Stuff/Red Wolf.md",
-    "Stuff/Creatures/Blood Stuff/Blood Body.md",
-    "Stuff/Creatures/Blood Stuff",
-    "Characters/Ascendants/Transcension Candidates/Time Guy.md",
-    "Characters/Covenant/Untitled 1.md",
-    "Formations/Dreaming of Distant Realms.md",
+    "Timeline/Era of Prosperity/Era of Fortune.md",
+    "Timeline/Era of Order.md",
     "Characters/Ascendants/Transcension Candidates/Boundless.md",
-    "Dao/Flow/Engraving.md",
-    "Factions/Organisations/Horizon Walkers.md",
+    "Characters/Ascendants/Transcension Candidates/Time Guy.md",
+    "Dao/Life/Monster.md",
     "Characters/Solo/Yang Supreme.md",
-    "Characters/Ascendants/Transcension Candidates/Bloods.md",
-    "Factions/Organisations/Clans of Evolution.md",
+    "Characters/Beyonders/Isolations.md",
+    "He Who Ran.md",
+    "King Consort.md",
+    "Characters/Solo/Scriptures.md",
+    "Transformation.md",
+    "Characters/Horizon Walkers/Historic/Solace.md",
+    "Characters/Ascendants/Cold Steel Pride Authority.md",
+    "Characters/Ascendants/Painter.md",
+    "Characters/Solo/Amani.md",
+    "Characters/Solo/Main Character.md",
+    "Characters/Covenant/Aletha.md",
+    "Regions/Rivers and Lakes/Land of Rivers and Lakes.md",
+    "Characters/Land of Rivers and Lakes/Sword Supreme.md",
+    "Dao/Principles/Events.md",
+    "Characters/Ascendants/Tribulations.md",
+    "Characters/Land of Rivers and Lakes/Soul Supreme.md",
+    "Characters/Ascendants/Transcension Candidates/Mara.md",
+    "Characters/Horizon Walkers/Scouted/Sound of the Wind.md",
+    "Stuff/Creatures/Blood Stuff/Red Wolf.md",
+    "Characters/Covenant/Red Wolves.md",
+    "Stuff/Creatures/Blood Stuff",
     "Dao/Stages",
     "Dao/Theres levels to this shit",
     "Dao/Principles",

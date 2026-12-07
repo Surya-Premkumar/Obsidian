@@ -2,7 +2,8 @@
 tags:
   - Character
 ---
-He who is unbound by 
+Literally just a dude who hides. Complemented by [[He Who Ran]]
+
 
 
 # Aspectual Formation 

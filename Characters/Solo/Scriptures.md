@@ -6,9 +6,9 @@ tags:
 Old Asian man, long white beard, wears full white outfit, holds a brush for writing his Scriptures.
 
 Uses Ink to create Scripture [[Engraving|Engravings]]. Creating his own principles based on Scripture.
-Uses Paper for defences and melee attacks, and ink for offence and long range attacks
+Uses Paper for defence and melee attacks, and ink for offence and long range attacks
 
-
+Creator of the Words Inheritance (Spoken Word Immortal & Written Word Immort)
 # Aspectual Formation 
 
 ### Defence

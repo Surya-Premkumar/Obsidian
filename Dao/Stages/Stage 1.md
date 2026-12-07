@@ -11,7 +11,7 @@ Purify to [[Stage 2]]
 ### Volume 1
 - [[Characters/Ascendants/Transcension Candidates/Mara]]
 - [[Boundless]]
-- [[Ceaseless Calamities]]
+- [[Tribulations]]
 - [[Cold Steel Pride Authority]]
 - [[Daoist Carving the Path]]
 - [[Painter]]
