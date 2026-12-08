@@ -10,5 +10,5 @@ Members
 
 Future members 
 - [[Dark Heavens Emperor]]
-- [[Main Character]]
+- [[Tian]]
 - 

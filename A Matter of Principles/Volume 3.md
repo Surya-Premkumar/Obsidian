@@ -27,10 +27,10 @@ Forcing [[Boundless]] to start their transcension early. They
 
 
 
-### Part 4:   [[Main Character|The Light of Heaven]]
+### Part 4:   [[Tian|The Light of Heaven]]
 
 
 
-Throughout Volume 2, we see the [[Main Character]] going around to different stars and setting up [[Transcending the Heavens in a Single Step|THSS]] on different stars that are used for channelling the light of the suns.
+Throughout Volume 2, we see the [[Tian]] going around to different stars and setting up [[Transcending the Heavens in a Single Step|THSS]] on different stars that are used for channelling the light of the suns.
 
 We find out that the formation's core is his own body and he uses it to transcend. 

@@ -18,7 +18,7 @@ One of the largest militaries in the world, but nowhere near the strongest since
 
 # Volume 1
 
-The head of the Faction will meet with [[Main Character]] on neutral terms
+The head of the Faction will meet with [[Tian]] on neutral terms
 
 
 # Volume 2

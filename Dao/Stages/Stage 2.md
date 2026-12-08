@@ -15,7 +15,7 @@ Candidates
 - [[Boundless]]
 - [[Characters/Ascendants/Transcension Candidates/Mara]]
 - [[Temporal]]
-- [[Main Character|Light of Heaven]]
+- [[Tian|Light of Heaven]]
 - [[Dark Heavens Emperor]]
 
 

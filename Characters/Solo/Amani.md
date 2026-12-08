@@ -10,5 +10,6 @@ When other look into my eyes in the memories they hold of me, they will see you 
 ```
 
 
-originally the lover of [[Main Character]]. Introduced int the first chapter
+originally the lover of [[Tian]]. Introduced int the first chapter
 
+# [[Water]]

@@ -2,4 +2,4 @@
 - [[Volume 2]]
 - [[Volume 3]]
 
-Main character: [[Main Character]]
+Main character: [[Tian]]

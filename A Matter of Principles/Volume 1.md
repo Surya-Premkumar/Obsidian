@@ -17,7 +17,7 @@ The conflict between [[Stability Society]] & [[Nomads]] is visible since the Nom
 
 # Beginning 
 
-[[Main Character]] be chilling on [[Planet A]], passive words about how the [[Nomads|Nomads]] stopped coming round to the [[Planet A|Citadel]]. 
+[[Tian]] be chilling on [[Planet A]], passive words about how the [[Nomads|Nomads]] stopped coming round to the [[Planet A|Citadel]]. 
 
 
 # Enlightenment 

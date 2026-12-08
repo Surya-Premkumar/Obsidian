@@ -16,7 +16,7 @@ Purify to [[Stage 2]]
 - [[Daoist Carving the Path]]
 - [[Painter]]
 ### Volume 2
-- [[Main Character]]
+- [[Tian]]
 - [[Dark Heavens Emperor]]
 - 
 

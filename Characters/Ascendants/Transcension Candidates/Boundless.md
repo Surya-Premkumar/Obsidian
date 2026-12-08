@@ -12,7 +12,7 @@ Turning Dreams & Imagination into Reality
 
 # Early life
 
-Originally a young tribe leader, alongside [[Time Guy]] during the end of [[Era of Order]]
+Originally a young tribe leader, alongside [[Temporal]] during the end of [[Era of Order]]
 
 
 
